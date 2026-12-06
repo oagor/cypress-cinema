@@ -1,0 +1,38 @@
+{
+  "main": {
+    "dayTabs": "a.page-nav__day",
+    "todayTab": "a.page-nav__day_today",
+    "movie": ".movie",
+    "movieTitle": ".movie__title",
+    "hallBlock": ".movie-seances__hall",
+    "hallTitle": ".movie-seances__hall-title",
+    "seanceTime": ".movie-seances__time",
+    "activeSeanceTime": ".movie-seances__time:not(.acceptin-button-disabled)"
+  },
+  "login": {
+    "email": "input[name='email']",
+    "password": "input[name='password']",
+    "submit": "input.login__button"
+  },
+  "admin": {
+    "hallDeleteButton": "button.conf-step__button-trash",
+    "hallNameAttr": "data-hall-name"
+  },
+  "booking": {
+    "seatsWrapper": ".buying-scheme__wrapper",
+    "acceptButton": ".acceptin-button"
+  },
+  "ticket": {
+    "title": ".ticket__check-title",
+    "movie": ".ticket__title",
+    "chairs": ".ticket__chairs",
+    "hall": ".ticket__hall",
+    "start": ".ticket__start",
+    "cost": ".ticket__cost"
+  },
+  "text": {
+    "adminOpened": "Конфигурация залов",
+    "authError": "Ошибка авторизации!",
+    "ticketsTitle": "Вы выбрали билеты:"
+  }
+}
