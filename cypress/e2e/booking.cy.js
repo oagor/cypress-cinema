@@ -3,13 +3,11 @@ describe("Бронирование билетов", () => {
     cy.fixture("selectors").then((s) => {
       cy.fixture("loginData").then((d) => {
         cy.fixture("seats").then((seats) => {
-          // 1. Входим в админку
           cy.visit("/admin/");
           cy.get(s.login.email).type(d.happy.email);
           cy.get(s.login.password).type(d.happy.password);
           cy.get(s.login.submit).click();
 
-          // 2. Берём названия залов из админки
           cy.get(s.admin.hallDeleteButton).then(($buttons) => {
             const adminHalls = [...$buttons]
               .map((button) =>
@@ -19,7 +17,6 @@ describe("Бронирование билетов", () => {
               )
               .filter(Boolean);
 
-            // 3. На главной ищем зал из админки с доступным сеансом
             cy.visit("/client/index.php");
             cy.get(s.main.seanceTime).should("exist");
 
@@ -46,7 +43,6 @@ describe("Бронирование билетов", () => {
 
               cy.wrap(hall).find(s.main.activeSeanceTime).first().click();
 
-              // 4. Выбираем места из фикстуры
               seats.forEach((seat) => {
                 cy.get(
                   `${s.booking.seatsWrapper} > :nth-child(${seat.row}) > :nth-child(${seat.seat})`
@@ -54,7 +50,6 @@ describe("Бронирование билетов", () => {
               });
               cy.get(s.booking.acceptButton).click();
 
-              // 5. Проверяем страницу с билетом
               const expectedChairs = seats
                 .map((seat) => `${seat.row}/${seat.seat}`)
                 .join(", ");
