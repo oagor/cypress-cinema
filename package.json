@@ -8,6 +8,7 @@
     "cy:open": "cypress open",
     "cy:run": "cypress run",
     "cy:record": "cypress run --record",
+    "cy:parallel": "ID=${BUILD_TAG:-local-$(date +%s)}; npm run cy:record -- --parallel --ci-build-id $ID & P1=$!; npm run cy:record -- --parallel --ci-build-id $ID & P2=$!; wait $P1; R1=$?; wait $P2; R2=$?; [ $R1 -eq 0 ] && [ $R2 -eq 0 ]",
     "format": "prettier --write ."
   },
   "keywords": [],

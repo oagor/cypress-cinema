@@ -20,6 +20,7 @@
   },
   "booking": {
     "seatsWrapper": ".buying-scheme__wrapper",
+    "freeSeat": ".buying-scheme__chair_standart:not(.buying-scheme__chair_taken), .buying-scheme__chair_vip:not(.buying-scheme__chair_taken)",
     "acceptButton": ".acceptin-button"
   },
   "ticket": {
