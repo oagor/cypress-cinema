@@ -2,6 +2,7 @@ const { defineConfig } = require("cypress");
 
 module.exports = defineConfig({
   projectId: "ytxhhq",
+  forceHttp1: true,
   e2e: {
     baseUrl: "http://qamid.tmweb.ru",
     viewportWidth: 1280,

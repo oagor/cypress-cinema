@@ -8,7 +8,11 @@
     "cy:open": "cypress open",
     "cy:run": "cypress run",
     "cy:record": "cypress run --record",
-    "cy:parallel": "ID=${BUILD_TAG:-local-$(date +%s)}; npm run cy:record -- --parallel --ci-build-id $ID & P1=$!; npm run cy:record -- --parallel --ci-build-id $ID & P2=$!; wait $P1; R1=$?; wait $P2; R2=$?; [ $R1 -eq 0 ] && [ $R2 -eq 0 ]",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:firefox": "cypress run --browser firefox",
+    "cy:run:edge": "cypress run --browser edge",
+    "cy:parallel": "node scripts/parallel.js \"--parallel --browser chrome\" \"--parallel --browser chrome\"",
+    "cy:parallel:browsers": "node scripts/parallel.js \"--group chrome --browser chrome\" \"--group firefox --browser firefox\"",
     "format": "prettier --write ."
   },
   "keywords": [],
@@ -16,7 +20,7 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "cypress": "^16.5.0",
+    "cypress": "^16.7.0",
     "prettier": "^3.10.2"
   }
 }
