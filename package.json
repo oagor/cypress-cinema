@@ -13,6 +13,7 @@
     "cy:run:edge": "cypress run --browser edge",
     "cy:parallel": "node scripts/parallel.js \"--parallel --browser chrome\" \"--parallel --browser chrome\"",
     "cy:parallel:browsers": "node scripts/parallel.js \"--group chrome --browser chrome\" \"--group firefox --browser firefox\"",
+    "cy:parallel:folders": "node scripts/parallel.js \"--group client --browser chrome --spec cypress/e2e/client/*.cy.js\" \"--group admin --browser chrome --spec cypress/e2e/admin/*.cy.js\"",
     "format": "prettier --write ."
   },
   "keywords": [],

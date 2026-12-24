@@ -21,6 +21,7 @@
   "booking": {
     "seatsWrapper": ".buying-scheme__wrapper",
     "freeSeat": ".buying-scheme__chair_standart:not(.buying-scheme__chair_taken), .buying-scheme__chair_vip:not(.buying-scheme__chair_taken)",
+    "selectedClass": "buying-scheme__chair_selected",
     "acceptButton": ".acceptin-button"
   },
   "ticket": {
@@ -33,6 +34,12 @@
   },
   "text": {
     "adminOpened": "Конфигурация залов",
+    "adminSections": [
+      "Управление залами",
+      "Конфигурация залов",
+      "Конфигурация цен",
+      "Сетка сеансов"
+    ],
     "authError": "Ошибка авторизации!",
     "ticketsTitle": "Вы выбрали билеты:"
   }
