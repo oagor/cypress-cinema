@@ -1,8 +1,6 @@
-cd ~/Documents/cypress-cinema
-cat > README.md << 'EOF'
 # Тесты для кинотеатра «Идём в кино»
 
-Моё дз по Cypress и Jenkins. Тестирую вот этот сайт: http://qamid.tmweb.ru
+Тесты на Cypress и запуск через Jenkins. Тестирую вот этот сайт: http://qamid.tmweb.ru
 
 ## Как поставить
 
@@ -34,4 +32,3 @@ cat > README.md << 'EOF'
 - `cypress/e2e/admin`: админка
 - `cypress/fixtures`: селекторы и данные
 - `scripts/parallel.js`: запускает потоки параллельно
-EOF
